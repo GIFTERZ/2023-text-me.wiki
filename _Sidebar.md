@@ -3,4 +3,4 @@
 ### 팀 규칙
 
 - Team Culture
-- Branch Strategy
+- [Branch Strategy](https://github.com/GIFTERZ/text-me/wiki/Branch-Strategy)
