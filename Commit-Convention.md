@@ -1,0 +1,3 @@
+- [AngularJS Git Commit Message Conventions](https://gist.github.com/stephenparish/9941e89d80e2bc58a153)을 준수합니다.
+- 커밋 메세지 마지막에 관련 이슈 번호를 추가합니다.
+   - ex) `refactor: 그룹 조회시 엔티티를 fetch join으로 조회 (#910)`
