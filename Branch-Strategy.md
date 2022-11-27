@@ -7,7 +7,6 @@ https://youngtoad.tistory.com/46
 - 구분 기호는 언더바(_)를 사용하여 구분!
 - branch type
   - production(배포할 소스가 들어있는 branch)
-  - pre-production(master -> production 사이의 staging 단계의 branch)
   - master(개발버전 소스가 들어있는 branch로 feature에서 merge request를 통해 merge)
   - feature(모든 기능 구현을 할 때 사용할 sub branch)
 
